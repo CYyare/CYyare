@@ -9,7 +9,7 @@
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=8BE9FD&center=true&vCenter=true&width=700&lines=%E5%85%B4%E8%B6%A3%E4%BD%BF%E7%84%B6%20%C2%B7%20%E6%8C%81%E7%BB%AD%E6%8A%98%E8%85%BE;DeepSeek%20Harness%20%E6%8F%92%E4%BB%B6%E7%8E%A9%E5%AE%B6;QQ%20Bot%20%7C%20RP%20Card%20%7C%20%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7" alt="Typing SVG" /></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=8BE9FD&center=true&vCenter=true&width=700&lines=%E5%85%B4%E8%B6%A3%E4%BD%BF%E7%84%B6%20%C2%B7%20%E6%8C%81%E7%BB%AD%E6%8A%98%E8%85%BE;DeepSeek%20Harness%20%E6%8F%92%E4%BB%B6%E7%8E%A9%E5%AE%B6;QQ%20Bot%20%7C%20RP%20Card%20%7C%20%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7" alt="Typing SVG" /></a>
 </div>
 
 ---
