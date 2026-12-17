@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="232" viewBox="0 0 540 232" fill="none">
+  <defs>
+    <linearGradient id="line" x1="28" y1="0" x2="512" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8be9fd"/>
+      <stop offset="0.55" stop-color="#bd93f9"/>
+      <stop offset="1" stop-color="#ff79c6"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="538" height="230" rx="18" fill="#0a1120" stroke="#26314a" stroke-width="1.5"/>
+  <text x="28" y="38" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'Microsoft YaHei',monospace" font-size="11" letter-spacing="2.5" fill="#7d8aa3">GITHUB OVERVIEW</text>
+  <text x="512" y="38" text-anchor="end" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'Microsoft YaHei',monospace" font-size="11" fill="#8be9fd">@CYyare</text>
+  <line x1="28" y1="54" x2="512" y2="54" stroke="#1d2a42"/>
+    <text x="90" y="124" text-anchor="middle" font-family="'Segoe UI',Arial,'Microsoft YaHei',sans-serif" font-weight="800" font-size="40" fill="#8be9fd">8</text>
+    <text x="90" y="152" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" letter-spacing="1.6" fill="#7d8aa3">REPOSITORIES</text>
+    <text x="210" y="124" text-anchor="middle" font-family="'Segoe UI',Arial,'Microsoft YaHei',sans-serif" font-weight="800" font-size="40" fill="#ff79c6">2</text>
+    <text x="210" y="152" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" letter-spacing="1.6" fill="#7d8aa3">TOTAL STARS</text>
+    <text x="330" y="124" text-anchor="middle" font-family="'Segoe UI',Arial,'Microsoft YaHei',sans-serif" font-weight="800" font-size="40" fill="#bd93f9">0</text>
+    <text x="330" y="152" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" letter-spacing="1.6" fill="#7d8aa3">FORKS</text>
+    <text x="450" y="124" text-anchor="middle" font-family="'Segoe UI',Arial,'Microsoft YaHei',sans-serif" font-weight="800" font-size="40" fill="#50fa7b">0</text>
+    <text x="450" y="152" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" letter-spacing="1.6" fill="#7d8aa3">FOLLOWERS</text>
+  <line x1="28" y1="196" x2="512" y2="196" stroke="url(#line)" stroke-opacity="0.45"/>
+  <text x="270" y="215" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'Microsoft YaHei',monospace" font-size="10" fill="#56637a">updated 2026-12-17 · data from GitHub API</text>
+</svg>
