@@ -19,5 +19,5 @@
     <text x="450" y="124" text-anchor="middle" font-family="'Segoe UI',Arial,'Microsoft YaHei',sans-serif" font-weight="800" font-size="40" fill="#50fa7b">0</text>
     <text x="450" y="152" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" letter-spacing="1.6" fill="#7d8aa3">FOLLOWERS</text>
   <line x1="28" y1="196" x2="512" y2="196" stroke="url(#line)" stroke-opacity="0.45"/>
-  <text x="270" y="215" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'Microsoft YaHei',monospace" font-size="10" fill="#56637a">updated 2026-12-20 · data from GitHub API</text>
+  <text x="270" y="215" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'Microsoft YaHei',monospace" font-size="10" fill="#56637a">updated 2026-12-21 · data from GitHub API</text>
 </svg>
